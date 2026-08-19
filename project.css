@@ -182,8 +182,8 @@ a{
         
     }
 }
-/* videos inside each box */
-video{
+/* photo inside each box */
+#playphoto{
     width: 100%;
     height: auto;
     object-fit: cover;

@@ -1,0 +1,9 @@
+photo2 filter=lfs diff=lfs merge=lfs -text
+photo filter=lfs diff=lfs merge=lfs -text
+photo3 filter=lfs diff=lfs merge=lfs -text
+photo2/portfolio[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
+photo2/dukeos[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
+photo2/personal[[:space:]]web[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
+photo2/iwtv[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
+photo2/kirby[[:space:]]calc[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
+photo2/musicplayer[[:space:]]vid.mov filter=lfs diff=lfs merge=lfs -text
